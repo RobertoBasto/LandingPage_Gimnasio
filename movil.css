@@ -1,0 +1,134 @@
+@media(max-width:480px) {
+/*header////////////////////*/
+header {
+    display:flex;
+    flex-direction: column;
+}
+
+.nave {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap:20px;
+    background-color: var(--rojo);  
+}
+
+.nave a{
+    color:var(--blanco);
+    width:100%;
+    border-bottom: 2px solid var(--blanco);
+    padding:5px 20px;
+}
+
+.nave.active {
+  display: flex;
+}
+ .hamburguesa {
+    display:flex;
+    align-items: center;
+ }
+
+ .hamburguesa a{
+    color:var(--rojo);
+    font-size: 30px;
+ }
+
+ .phone {
+    display:flex;
+    justify-content: space-between;
+    gap:100px;
+ }
+/*///////////////////////////////*/
+
+/*slide////////////////////*/
+.filtro {
+  position: absolute;
+  max-width: 100%;
+  top: 30%;
+  left: 15%;
+  font-family: Arial, Helvetica, sans-serif;
+  z-index: 3;
+}
+.background {
+    max-width: 600px;
+    position: absolute;
+    background-color: color-mix(in srgb, var(--rojo) 50%, transparent);
+    padding:30px;
+}
+.filtro h2{
+  font-size:60px;
+  color:var(--blanco);
+}
+
+.filtro p{
+  display:none;
+}
+
+/*///////////////////////////////*/
+
+/*/////SERVICES/////////////*/
+
+.t1{
+  display:none;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.t2 {
+  display:flex;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  border-bottom: 4px solid black;
+  border-bottom-width: 5px;
+  padding-bottom: 10px;  color:var(--rojo);
+  margin-left: 70px;
+  margin-right: 70px;
+}
+
+.iconos {
+  display:flex;
+  gap:30px;
+  padding:0px 20px;
+  flex-direction: column;
+}
+.arti {
+  box-shadow: 5px 0px 10px rgba(0, 0, 0, 0.3);
+  border-radius: 5px;
+}
+
+/*///////////////////////////////*/
+
+
+/*/////Gallery/////////////*/
+.galeria {
+  display:flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  background-color: var(--blanco);
+  padding:80px 0px;
+  margin: 20px;
+}
+
+
+.fotos {
+    display:grid;
+    margin:10px 0px;
+    grid-template-areas: "fot1" 
+                           "fot3" 
+                         "fot4" 
+                         "fot2";
+}
+/*/////////////////////////////*/
+
+/*/////Footer/////////////*/
+.abajo {
+  display:flex;
+  justify-content: center;
+  padding:20px;
+  border:2px var(--rojo) solid;
+  align-items: center;
+}
+.privacy {
+  display:none;
+}
+/*/////////////////////////////*/
+}
